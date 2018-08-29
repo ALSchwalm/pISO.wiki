@@ -1,5 +1,3 @@
-# Setting up your SD card for the first time
-
 Before using the pISO, you will need to install the pISO operating system to an SD card. This card will also act as the physical storage for the virtual drives you create on the pISO, so it is best to make it as large and fast as possible.
 
 ### Supported SD Cards

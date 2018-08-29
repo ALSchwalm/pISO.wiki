@@ -1,9 +1,9 @@
 **Setup**
 - [Attaching the pISO]()
 - [Setting up your SD Card](https://github.com/ALSchwalm/pISO/wiki/Setting-Up-Your-SD-Card-For-The-First-Time)
-  - [Linux: Formatting the SD card](https://github.com/ALSchwalm/pISO/wiki/Linux:-Formatting-the-SD-card)
-  - [MacOS: Formatting the SD card]()
-  - [Windows: Formatting the SD card]()
+  - [Linux: Installation](https://github.com/ALSchwalm/pISO/wiki/Linux:-Formatting-the-SD-card)
+  - [MacOS: Installation]()
+  - [Windows: Installation]()
 - [Updating the pISO OS]()
 
 **Usage**

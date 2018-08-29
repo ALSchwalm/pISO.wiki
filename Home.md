@@ -13,6 +13,6 @@ This wiki provides setup and usage instructions for the [pISO](https://www.kicks
 - [Storing and Mounting ISOS]()
 - [WiFi]()
 - [Snapshots]()
-- [Additional Configuration]()
+- [Additional Configuration](https://github.com/ALSchwalm/pISO/wiki/Additional-Configuration)
 
 [**Frequently Asked Questions**]()

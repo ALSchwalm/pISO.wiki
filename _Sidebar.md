@@ -4,7 +4,7 @@
   - [Linux: Installation](https://github.com/ALSchwalm/pISO/wiki/Linux:-Formatting-the-SD-card)
   - [MacOS: Installation]()
   - [Windows: Installation]()
-- [Updating the pISO OS]()
+- [Updating the pISO OS](https://github.com/ALSchwalm/pISO/wiki/Updating-the-pISO-OS)
 
 **Usage**
 - [Creating or Deleting a virtual drive]()

@@ -12,3 +12,5 @@
 - [WiFi]()
 - [Snapshots]()
 - [Additional Configuration]()
+
+[**Frequently Asked Questions**]()

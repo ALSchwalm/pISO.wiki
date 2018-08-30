@@ -1,4 +1,4 @@
-The page documents how to attach the pISO to your Raspberry Pi Zero.
+The page documents how to attach the pISO to your Raspberry Pi Zero. For instructions on how to setup your SD card with the pISO OS, please see [this page](https://github.com/ALSchwalm/pISO/wiki/Setting-Up-Your-SD-Card-For-The-First-Time)
 
 ## Attaching the pISO with a cover
 

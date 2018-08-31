@@ -12,6 +12,6 @@
 - [WiFi]()
 - [Snapshots]()
 - [Additional Configuration](https://github.com/ALSchwalm/pISO/wiki/Additional-Configuration)
-- [Reporting an Issue]()
+- [Reporting an Issue](https://github.com/ALSchwalm/pISO/wiki/Reporting-an-Issue)
 
 [**Frequently Asked Questions**]()

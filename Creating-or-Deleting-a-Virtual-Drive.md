@@ -22,7 +22,7 @@ Also note that because the pISO supports overprovisioning (see [Overprovision]()
 
 Note that this process is irreversible, so proceed with caution! 
 
-1. Select the 'Option' menu item to expand the available options
+1. Select the 'Options' menu item to expand the available options
 
 ![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/create-delete-4.jpg)
 

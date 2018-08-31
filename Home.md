@@ -1,4 +1,4 @@
-This wiki provides setup and usage instructions for the [pISO](https://www.kickstarter.com/projects/178023282/piso-the-most-versatile-flash-drive-yet). If you have a question about payment or shipping, please message `adamschwalm@gmail.com` for assistance.
+This wiki provides setup and usage instructions for the [pISO](https://www.kickstarter.com/projects/178023282/piso-the-most-versatile-flash-drive-yet). If you have a question about payment or shipping, please message `product@piso.support` for assistance.
 
 **Setup**
 - [Attaching the pISO](https://github.com/ALSchwalm/pISO/wiki/Attaching-the-pISO)
@@ -14,6 +14,6 @@ This wiki provides setup and usage instructions for the [pISO](https://www.kicks
 - [WiFi]()
 - [Snapshots]()
 - [Additional Configuration](https://github.com/ALSchwalm/pISO/wiki/Additional-Configuration)
-- [Reporting an Issue]()
+- [Reporting an Issue](https://github.com/ALSchwalm/pISO/wiki/Reporting-an-Issue)
 
 [**Frequently Asked Questions**]()

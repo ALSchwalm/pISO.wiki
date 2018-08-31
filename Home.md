@@ -3,7 +3,7 @@ This wiki provides setup and usage instructions for the [pISO](https://www.kicks
 **Setup**
 - [Attaching the pISO](https://github.com/ALSchwalm/pISO/wiki/Attaching-the-pISO)
 - [Setting up your SD Card](https://github.com/ALSchwalm/pISO/wiki/Setting-Up-Your-SD-Card-For-The-First-Time)
-  - [Linux: Installation](https://github.com/ALSchwalm/pISO/wiki/Linux:-Formatting-the-SD-card)
+  - [Linux: Installation](https://github.com/ALSchwalm/pISO/wiki/Linux:-Installation)
   - [MacOS: Installation]()
   - [Windows: Installation]()
 - [Updating the pISO OS](https://github.com/ALSchwalm/pISO/wiki/Updating-the-pISO-OS)

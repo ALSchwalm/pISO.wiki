@@ -9,10 +9,12 @@ This wiki provides setup and usage instructions for the [pISO](https://www.kicks
 - [Updating the pISO OS](https://github.com/ALSchwalm/pISO/wiki/Updating-the-pISO-OS)
 
 **Usage**
-- [Creating or Deleting a virtual drive]()
+- [Creating or Deleting a virtual drive](https://github.com/ALSchwalm/pISO/wiki/Creating-or-Deleting-a-Virtual-Drive)
 - [Storing and Mounting ISOS]()
+- [Non-removable and Read-only Drives]()
 - [WiFi]()
 - [Snapshots]()
+- [Overprovisioning]()
 - [Additional Configuration](https://github.com/ALSchwalm/pISO/wiki/Additional-Configuration)
 - [Reporting an Issue](https://github.com/ALSchwalm/pISO/wiki/Reporting-an-Issue)
 

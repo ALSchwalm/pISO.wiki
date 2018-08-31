@@ -9,6 +9,7 @@
 **Usage**
 - [Creating or Deleting a virtual drive]()
 - [Storing and Mounting ISOS]()
+- [Non-removable and Read-only Drives]()
 - [WiFi]()
 - [Snapshots]()
 - [Overprovisioning]()

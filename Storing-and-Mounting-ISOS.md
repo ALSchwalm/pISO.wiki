@@ -1,7 +1,5 @@
 Of course, one of the main features of the pISO is its ability to present disk images (ISOs) as virtual CDs. This page documents this feature.
 
-## Adding ISOS to the pISO
-
 1. First, create a virtual drive by following the instructions [here](https://github.com/ALSchwalm/pISO/wiki/Creating-or-Deleting-a-Virtual-Drive#creating-a-new-virtual-drive).
 
 2. Select your virtual drive. A small square should appear next to the name of the drive indicating that the drive is 'plugged in'. It should appear as a USB drive on you computer.

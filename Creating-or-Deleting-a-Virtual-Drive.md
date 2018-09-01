@@ -16,7 +16,9 @@ Also note that because the pISO supports overprovisioning (see [Overprovision]()
 
 ![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/create-delete-3.jpg)
 
-4. At this point, pISO will create the new drive and format it as you specified. Please do not unplug the pISO during this process. When the drive is created you will be taken back to the main pISO screen, but there will now be a 'Drive0' menu item. You have created a virtual drive! Simply repeat this process to create additional drives.
+4. At this point, pISO will create the new drive and format it as you specified. Please do not unplug the pISO during this process. When the drive is created you will be taken back to the main pISO screen, but there will now be a 'Drive0' menu item. You have created a virtual drive! Simply repeat this process to create additional drives. \
+\
+Selecting the new drive will cause it to appear to be 'plugged in' to the computer the pISO is attached to. Selecting it again will 'unplug' it.
 
 ## Deleting a Virtual Drive
 

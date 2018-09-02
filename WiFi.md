@@ -67,7 +67,7 @@ password="mystrongpassword"
 
 ## Services
 
-pISO provides a few network services. To access these, you will need to know you username and password (see 'User Configuration' above), and the IP address of the pISO. Currently, pISO will start the following servers:
+pISO provides a few network services. To access these, you will need to know you username and password (default username is 'piso' and password is 'password'. See 'User Configuration' above), and the IP address of the pISO. Currently, pISO will start the following servers:
 
 1. An FTP server
 2. A SMB (windows file server)

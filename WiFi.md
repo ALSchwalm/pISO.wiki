@@ -26,3 +26,27 @@ password="somenetworkpassword"
 ![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/wifi-3.jpg)
 
 8. You can now access the services [documented below](link) at the given IP address.
+
+## Creating a new wireless network
+
+The pISO is also able to create its own wireless network. Follow the steps below to configure this feature. Be default, the pISO will create a network named 'piso' with a default password of 'password'. If you do not want to change these defaults, you can skip to step 5 below.
+
+1. Remove your SD card from the Raspberry Pi and plug it in to your computer
+2. Open the 'piso.config' file on the SD card.
+3. Edit the 'wifi.ap' section to contain the SSID (network name) and password you would like to use. For example, you might use something like:
+```
+[wifi.ap]
+ssid="new-wifi-name"
+password="somenetworkpassword"
+```
+4. Plug the SD card back in to your Raspberry Pi and power it on.
+5. Select 'WiFi' from the main menu
+
+![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/wifi-1.jpg)
+
+6. Select 'Activate AP' to start the wireless access point
+
+![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/wifi-4.jpg)
+
+7. You should now see the network you configured as available on you devices and be able to connect with the password you selected.
+8. Once you have connected from a device, you can access the services [documented below](link). The pISO's IP address will be '10.55.55.1' in this configuration.

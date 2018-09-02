@@ -64,3 +64,12 @@ name="adam"
 password="mystrongpassword"
 ```
 4. Plug the SD card back in to your Raspberry Pi and power it on. You can now access you network services with your configured username and password.
+
+## Services
+
+pISO provides a few network services. To access these, you will need to know you username and password (see 'User Configuration' above), and the IP address of the pISO. Currently, pISO will start the following servers:
+
+1. An FTP server
+2. A SMB (windows file server)
+
+These services allow the user to add/remove files to the pISO without unplugging it from a host device. Note however, that a given virtual drive cannot be in use in two places at once (as this would cause corruption). So you must 'unplug' the virtual drive (by selecting it from the main screen) before it is visible in the FTP or SMB servers.

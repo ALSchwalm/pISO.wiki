@@ -18,4 +18,4 @@ This wiki provides setup and usage instructions for the [pISO](https://www.kicks
 - [Additional Configuration](https://github.com/ALSchwalm/pISO/wiki/Additional-Configuration)
 - [Reporting an Issue](https://github.com/ALSchwalm/pISO/wiki/Reporting-an-Issue)
 
-[**Frequently Asked Questions**]()
+[**Frequently Asked Questions**](https://github.com/ALSchwalm/pISO/wiki/Frequently-Asked-Questions)

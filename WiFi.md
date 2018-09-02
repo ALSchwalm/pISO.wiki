@@ -25,7 +25,7 @@ password="somenetworkpassword"
 
 ![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/wifi-3.jpg)
 
-8. You can now access the services [documented below](link) at the given IP address.
+8. You can now access the services [documented below](https://github.com/ALSchwalm/pISO/wiki/WiFi#services) at the given IP address.
 
 ## Creating a new wireless network
 
@@ -49,7 +49,7 @@ password="somenetworkpassword"
 ![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/wifi-4.jpg)
 
 7. You should now see the network you configured as available on you devices and be able to connect with the password you selected.
-8. Once you have connected from a device, you can access the services [documented below](link). The pISO's IP address will be '10.55.55.1' in this configuration.
+8. Once you have connected from a device, you can access the services [documented below](https://github.com/ALSchwalm/pISO/wiki/WiFi#services). The pISO's IP address will be '10.55.55.1' in this configuration.
 
 ## User Configuration
 

@@ -50,3 +50,17 @@ password="somenetworkpassword"
 
 7. You should now see the network you configured as available on you devices and be able to connect with the password you selected.
 8. Once you have connected from a device, you can access the services [documented below](link). The pISO's IP address will be '10.55.55.1' in this configuration.
+
+## User Configuration
+
+Most of the network services provided by pISO require credentials to access. By default, the username required will be 'piso' and the password will be 'password'. These can be changed as follows:
+
+1. Remove your SD card from the Raspberry Pi and plug it in to your computer
+2. Open the 'piso.config' file on the SD card.
+3. Edit the 'user' section so that it contains the username and password you want. For example, you might change it to:
+```
+[[user]]
+name="adam"
+password="mystrongpassword"
+```
+4. Plug the SD card back in to your Raspberry Pi and power it on. You can now access you network services with your configured username and password.

@@ -13,7 +13,7 @@
 - [Storing and Mounting ISOS](https://github.com/ALSchwalm/pISO/wiki/Storing-and-Mounting-ISOS)
 - [Non-removable and Read-only Drives](https://github.com/ALSchwalm/pISO/wiki/Non-removable-and-Read-only-Drives)
 - [WiFi](https://github.com/ALSchwalm/pISO/wiki/WiFi)
-- [Snapshots]()
+- [Snapshots](https://github.com/ALSchwalm/pISO/wiki/Snapshots)
 - [Overprovisioning]()
 - [Additional Configuration](https://github.com/ALSchwalm/pISO/wiki/Additional-Configuration)
 - [Reporting an Issue](https://github.com/ALSchwalm/pISO/wiki/Reporting-an-Issue)

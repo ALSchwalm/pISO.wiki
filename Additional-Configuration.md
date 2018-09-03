@@ -10,6 +10,8 @@ For example, here is a sample config file:
 [ui]
 size_step=5
 default_size=50
+debounce_delay=100
+debounce_min_hold=40
 
 [user]
 name="piso"
@@ -17,11 +19,11 @@ password="password"
 
 [[wifi.client]]
 ssid="home-ap"
-password="faz"
+password="someexamplepassword"
 
 [[wifi.client]]
 ssid="test"
-password="foobar"
+password="adifferentpassword"
 
 [wifi.ap]
 ssid="piso"
@@ -36,6 +38,8 @@ As mentioned, `ui` contains options related to the user interface on the LCD. It
 
 - `size_step`: When selecting the size for a new drive, this is the percentage to increase or decrease the size by per button press.
 - `default_size`: When selecting the size for a new drive, this is the starting percentage
+- `debounce_delay`: The minimum time (in milliseconds) between events. Increase this value if you are seeing multiple button presses every time you press a button.
+- `debounce_min_hold`: The minimum time (in milliseconds) a button must be held to be considered a press. Increase this value if button presses are not registering.
 
 ## user
 

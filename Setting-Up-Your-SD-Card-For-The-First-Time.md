@@ -12,7 +12,15 @@ The latest release of the pISO operating system is available here: [Link](https:
 
 ### Installing the Image to the SD Card
 
-Please see the appropriate instructions for your operating system:
+Follow these steps to install the 'sdcard.img' file to your SD card.
 
-- [Windows users click here](link)
-- [MacOS/Linux users click here](link)
+1. Navigate to [https://etcher.io/](https://etcher.io/) and download the etcher application
+2. Open Etcher and select the 'sdcard.img' file as the image to flash and your sdcard as the device (it may be automatically selected). Ensure that you have the right device selected! You will lose any data you have on the SD card that is flashed.
+
+![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/install-1.png)
+
+3. Click 'Flash' to begin the process. Once it is finished, you should see a screen confirming that the flash has succeeded. You can confirm that everything has worked by unplugging the SD card and plugging it back in. You should now see a small (about 70MB) FAT32 partition that contains a few pISO OS files:
+
+![](https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/install-2.png)
+
+4. You can now insert the SD card in to your Raspberry Pi and boot up the pISO. Please see the other pages on this Wiki for information on specific features of the pISO like [creating drives](https://github.com/ALSchwalm/pISO/wiki/Creating-or-Deleting-a-Virtual-Drive) or [using ISOs](https://github.com/ALSchwalm/pISO/wiki/Storing-and-Mounting-ISOS)

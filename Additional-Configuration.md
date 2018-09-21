@@ -10,8 +10,8 @@ For example, here is a sample config file:
 [ui]
 size_step=5
 default_size=50
-debounce_delay=100
-debounce_min_hold=40
+min_button_press=50
+button_long_press=1400
 
 [user]
 name="piso"
@@ -38,8 +38,14 @@ As mentioned, `ui` contains options related to the user interface on the LCD. It
 
 - `size_step`: When selecting the size for a new drive, this is the percentage to increase or decrease the size by per button press.
 - `default_size`: When selecting the size for a new drive, this is the starting percentage
-- `debounce_delay`: The minimum time (in milliseconds) between events. Increase this value if you are seeing multiple button presses every time you press a button.
-- `debounce_min_hold`: The minimum time (in milliseconds) a button must be held to be considered a press. Increase this value if button presses are not registering.
+- `min_button_press`: The minimum time (in milliseconds) a button must be pressed to register a 'press'.
+- `button_long_press`: The minimum time (in milliseconds) a button must be held to be considered a 'long press'.
+
+## system
+
+This section contains configuration for various system-wide paramters.
+
+- `auto_fstrim`: When set to 'true', the pISO will perform an `fstrim` operation on drives at startup. This can improve the accuracy of the '% Free' displayed on the side of the screen, but may slow down startup.
 
 ## user
 

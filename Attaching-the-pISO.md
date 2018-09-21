@@ -22,7 +22,7 @@ _If you have purchased a cover to use with your pISO, please see [this section](
 
 5. Flip the pISO over and tighten the screws using a small Phillips-head screw driver
 
-[[https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/assemble-without-cover-4.jpg]]
+[[https://raw.githubusercontent.com/ALSchwalm/pISO/master/assets/assemble-without-cover-5.jpg]]
 
 6. You're done! Please read the rest of the wiki for information on setting up your SD card and using the pISO
 

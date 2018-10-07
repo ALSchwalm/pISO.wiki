@@ -45,7 +45,7 @@ As mentioned, `ui` contains options related to the user interface on the LCD. It
 
 This section contains configuration for various system-wide paramters.
 
-- `auto_fstrim`: When set to 'true', the pISO will perform an `fstrim` operation on drives at startup. This can improve the accuracy of the '% Free' displayed on the side of the screen, but may slow down startup.
+- `auto_fstrim`: When set to 'true' (e.g., adding a line `auto_fstrim=true`), the pISO will perform an `fstrim` operation on drives at startup. This can improve the accuracy of the '% Free' displayed on the side of the screen, but may slow down startup.
 
 ## user
 

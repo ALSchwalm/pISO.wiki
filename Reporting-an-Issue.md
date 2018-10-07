@@ -1,3 +1,5 @@
+_If you have an issue with delivery or payment, please contact product@piso.support instead of following the steps below._
+
 While we have prioritized stability when developing the pISO, it is still possible you will encounter an issue. If  your pISO stops responding or displays a message like "An error occurred", please follow the steps below to help resolve the issue:
 
 1. Remove your SD card from your Raspberry Pi and plug it in to your computer

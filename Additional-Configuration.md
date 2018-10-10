@@ -17,6 +17,10 @@ button_long_press=1400
 name="piso"
 password="password"
 
+[[drive]]
+name="Drive1"
+newname="Linux Drive"
+
 [[wifi.client]]
 ssid="home-ap"
 password="someexamplepassword"

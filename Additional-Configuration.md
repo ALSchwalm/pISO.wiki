@@ -58,6 +58,13 @@ This section contains information about the 'user' of the pISO. This will typica
 - `name`: The user's username
 - `password`: The user's password
 
+## drive
+
+This section (which can appear multiple times) contains configuration options about a specific virtual drive. The following options are currently supported:
+
+- `name`: The name of the drive the section is configuring. This should match the default name (e.g., 'Drive1').
+- `newname`: A new name to display for the drive
+
 ## wifi.ap
 
 When using the pISO as a WiFi hotspot, this section contains the name of the network and the password used to connect to it.

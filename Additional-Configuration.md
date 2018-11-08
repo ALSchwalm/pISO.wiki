@@ -45,7 +45,7 @@ As mentioned, `ui` contains options related to the user interface on the LCD. It
 - `default_size`: When selecting the size for a new drive, this is the starting percentage
 - `min_button_press`: The minimum time (in milliseconds) a button must be pressed to register a 'press'.
 - `button_long_press`: The minimum time (in milliseconds) a button must be held to be considered a 'long press'.
-- `sort_drives`: If set to 'true', virtual drivers are shorted by their names
+- `sort_drives`: If set to 'true' (e.g. "sort_drives=true"), virtual drivers are shorted by their names
 
 ## system
 

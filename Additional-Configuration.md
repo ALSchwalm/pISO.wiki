@@ -12,6 +12,7 @@ size_step=5
 default_size=50
 min_button_press=50
 button_long_press=1400
+sort_drives=true
 
 [user]
 name="piso"
@@ -44,10 +45,11 @@ As mentioned, `ui` contains options related to the user interface on the LCD. It
 - `default_size`: When selecting the size for a new drive, this is the starting percentage
 - `min_button_press`: The minimum time (in milliseconds) a button must be pressed to register a 'press'.
 - `button_long_press`: The minimum time (in milliseconds) a button must be held to be considered a 'long press'.
+- `sort_drives`: If set to 'true', virtual drivers are shorted by their names
 
 ## system
 
-This section contains configuration for various system-wide paramters.
+This section contains configuration for various system-wide parameters.
 
 - `auto_fstrim`: When set to 'true' (e.g., adding a line `auto_fstrim=true`), the pISO will perform an `fstrim` operation on drives at startup. This can improve the accuracy of the '% Free' displayed on the side of the screen, but may slow down startup.
 
